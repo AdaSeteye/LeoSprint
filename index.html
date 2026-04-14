@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LeoSprint Tech — Engineered for Speed. Built to Automate. Enterprise automation and cutting-edge software solutions."
+    />
+    <title>LeoSprint Tech — Automation &amp; Software Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body class="is-preloading">
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <div class="preloader-mark"></div>
+        <p class="preloader-text">LeoSprint Tech</p>
+      </div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <div
+      class="nav-backdrop"
+      id="navBackdrop"
+      hidden
+      aria-hidden="true"
+    ></div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">LeoSprint <strong>Tech</strong></span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <div class="nav-mega-wrap" data-mega>
+            <button
+              type="button"
+              class="nav-mega-trigger"
+              aria-expanded="false"
+              aria-controls="mega-capabilities"
+              id="mega-cap-btn"
+            >
+              Capabilities
+              <svg viewBox="0 0 12 8" aria-hidden="true">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div
+              class="nav-mega-panel"
+              id="mega-capabilities"
+              role="region"
+              aria-label="Capabilities menu"
+            >
+              <div class="mega-grid">
+                <div class="mega-col">
+                  <h3>Placeholder columns</h3>
+                  <ul class="mega-links">
+                    <li><a href="#bento">Capability matrix</a></li>
+                    <li><a href="#services">Service modules</a></li>
+                    <li><a href="#tabs-dept">Department views</a></li>
+                    <li><a href="#rail">Delivery streams</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h3>Industries (TBD)</h3>
+                  <ul class="mega-links">
+                    <li><a href="#manifesto">Positioning</a></li>
+                    <li><a href="#timeline">Engagement model</a></li>
+                    <li><a href="#insights">Insights shell</a></li>
+                    <li><a href="#faq">FAQ scaffold</a></li>
+                  </ul>
+                </div>
+                <div class="mega-feature">
+                  <h3 class="kicker kicker-tight">Featured slot</h3>
+                  <p>
+                    Replace this block with a flagship case study, product
+                    launch, or downloadable asset when content is ready.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-mega-wrap" data-mega>
+            <button
+              type="button"
+              class="nav-mega-trigger"
+              aria-expanded="false"
+              aria-controls="mega-company"
+              id="mega-co-btn"
+            >
+              Company
+              <svg viewBox="0 0 12 8" aria-hidden="true">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div
+              class="nav-mega-panel"
+              id="mega-company"
+              role="region"
+              aria-label="Company menu"
+            >
+              <div class="mega-grid">
+                <div class="mega-col">
+                  <h3>Company (TBD)</h3>
+                  <ul class="mega-links">
+                    <li><a href="#approach">Operating model</a></li>
+                    <li><a href="#stack">Technology</a></li>
+                    <li><a href="#pricing">Engagement tiers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h3>Resources (TBD)</h3>
+                  <ul class="mega-links">
+                    <li><a href="#insights">Articles</a></li>
+                    <li><a href="#rail">Playbooks</a></li>
+                    <li><a href="#footer">Newsletter</a></li>
+                  </ul>
+                </div>
+                <div class="mega-feature">
+                  <h3 class="kicker kicker-tight">Metrics strip</h3>
+                  <p>
+                    Hook this panel to live stats, certifications, or partner
+                    logos when your media library is populated.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#bento">Matrix</a>
+          <a href="#timeline">Process</a>
+          <a href="#insights">Insights</a>
+          <a href="#contact" class="nav-cta">Start a project</a>
+        </nav>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <div class="hero-canvas-host" aria-hidden="true">
+          <canvas id="heroCanvas" width="1600" height="900"></canvas>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-fg"></div>
+
+        <div class="hero-layout">
+          <div>
+            <p class="eyebrow reveal">Automation · Integration · Intelligence</p>
+            <h1 class="hero-title reveal reveal-delay-1" id="hero-heading">
+              <span class="line">Engineered for <em>Speed</em>.</span>
+              <span class="line">Built to <em>Automate</em>.</span>
+            </h1>
+            <p class="hero-lead reveal reveal-delay-2">
+              High-complexity shell for a product-led engineering studio.
+              Replace placeholder modules with real narratives, proof points,
+              and conversion paths as your content library grows.
+            </p>
+            <div class="hero-actions reveal reveal-delay-3">
+              <a href="#contact" class="btn btn-primary">Talk to us</a>
+              <a href="#bento" class="btn btn-ghost">Explore the matrix</a>
+              <button type="button" class="btn btn-outline" id="heroDemoBtn">
+                Cycle demo state
+              </button>
+            </div>
+            <dl class="hero-meta reveal reveal-delay-4">
+              <div>
+                <dt>Sprint cadence</dt>
+                <dd>Placeholder · 2-week slices</dd>
+              </div>
+              <div>
+                <dt>Delivery surface</dt>
+                <dd>Web · API · Workflow</dd>
+              </div>
+              <div>
+                <dt>Security posture</dt>
+                <dd>Placeholder compliance lane</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-stack reveal reveal-delay-2" aria-hidden="true">
+            <article class="hero-card">
+              <p class="hero-card-label">Module A — TBD</p>
+              <h3>Orchestration graph</h3>
+              <p>
+                Slot for diagram, KPI snapshot, or embedded preview of your
+                automation fabric.
+              </p>
+            </article>
+            <article class="hero-card">
+              <p class="hero-card-label">Module B — TBD</p>
+              <h3>Integration fabric</h3>
+              <p>
+                Swap for vendor logos, latency chart, or webhook/event timeline.
+              </p>
+            </article>
+            <article class="hero-card">
+              <p class="hero-card-label">Module C — TBD</p>
+              <h3>Reliability layer</h3>
+              <p>
+                Placeholder for SLO badges, on-call rotation, or incident
+                response copy.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-scroll">
+          <span>Scroll</span>
+          <span class="hero-scroll-line"></span>
+        </div>
+      </section>
+
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack">
+          <span class="marquee-item"
+            ><strong>LeoSprint</strong> — Engineered for Speed · Built to
+            Automate ·</span
+          >
+          <span class="marquee-item"
+            >Placeholder signal · Replace with awards, press, certifications
+            ·</span
+          >
+          <span class="marquee-item"
+            ><strong>LeoSprint</strong> — Engineered for Speed · Built to
+            Automate ·</span
+          >
+          <span class="marquee-item"
+            >Placeholder signal · Replace with awards, press, certifications
+            ·</span
+          >
+        </div>
+      </div>
+
+      <section class="manifesto" id="manifesto">
+        <div class="manifesto-inner reveal">
+          <p>
+            We build <em>deterministic systems</em> on top of chaotic
+            operations—so velocity compounds instead of creating rework.
+            <em>Content TBD:</em> your manifesto, proof, and category POV land
+            here.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="bento">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">01 — Capability matrix</p>
+            <h2>Bento grid shell</h2>
+            <p>
+              Twelve-column scaffold for mixed-density storytelling: metrics,
+              media, calls-to-action, and deep dives in one composable surface.
+            </p>
+          </header>
+          <div class="bento">
+            <article class="bento-cell span-8 tall reveal">
+              <span class="bento-tag">Hero tile · TBD</span>
+              <h3>Primary narrative surface</h3>
+              <p>
+                Use for video, interactive demo, or a large diagram. This cell
+                spans eight columns and two rows on desktop; it stacks first on
+                smaller breakpoints.
+              </p>
+            </article>
+            <article class="bento-cell span-4 reveal">
+              <span class="bento-tag">Metric · TBD</span>
+              <h3>North-star KPI</h3>
+              <p>Drop a live number, sparkline, or benchmark comparison.</p>
+            </article>
+            <article class="bento-cell span-4 reveal">
+              <span class="bento-tag">Proof · TBD</span>
+              <h3>Quote / logo row</h3>
+              <p>Compact social proof or testimonial excerpt.</p>
+            </article>
+            <article class="bento-cell span-6 reveal">
+              <span class="bento-tag">Offer · TBD</span>
+              <h3>Packaged engagement</h3>
+              <p>
+                Summarize a productized audit, pilot, or migration program.
+              </p>
+            </article>
+            <article class="bento-cell span-6 reveal">
+              <span class="bento-tag">Artifact · TBD</span>
+              <h3>Download / schema</h3>
+              <p>Architecture one-pager, security whitepaper, or API outline.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" id="stats" aria-label="Key metrics">
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <div class="stat-value-row">
+              <span class="stat-value" data-count="98">0</span>
+              <span class="stat-suffix">%</span>
+            </div>
+            <p class="stat-label">
+              Placeholder efficiency claim — replace with audited figure.
+            </p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value-row">
+              <span class="stat-value" data-count="24">0</span>
+              <span class="stat-suffix">/7</span>
+            </div>
+            <p class="stat-label">Always-on operations narrative (TBD).</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value-row">
+              <span class="stat-value" data-count="12">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <p class="stat-label">Placeholder integration endpoints / systems.</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value-row">
+              <span class="stat-value">∞</span>
+            </div>
+            <p class="stat-label">Scale story — swap for concrete ceiling data.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="rail-section section-alt" id="rail" aria-labelledby="rail-title">
+        <div class="rail-head">
+          <h2 id="rail-title">Horizontal delivery rail</h2>
+          <div class="rail-controls">
+            <button
+              type="button"
+              class="btn btn-icon btn-ghost rail-prev"
+              data-rail-prev
+              aria-label="Scroll rail left"
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              class="btn btn-icon btn-ghost rail-next"
+              data-rail-next
+              aria-label="Scroll rail right"
+            >
+              →
+            </button>
+          </div>
+        </div>
+        <div class="rail" id="deliveryRail" tabindex="0">
+          <article class="rail-card reveal">
+            <span class="rail-meta">Stream 01 · TBD</span>
+            <h3>Discovery &amp; instrumentation</h3>
+            <p>
+              Placeholder for workshops, telemetry design, and success metric
+              framing before build.
+            </p>
+          </article>
+          <article class="rail-card reveal">
+            <span class="rail-meta">Stream 02 · TBD</span>
+            <h3>Architecture &amp; threat modeling</h3>
+            <p>
+              Slot for security review summaries, data-flow diagrams, and
+              governance checkpoints.
+            </p>
+          </article>
+          <article class="rail-card reveal">
+            <span class="rail-meta">Stream 03 · TBD</span>
+            <h3>Implementation sprints</h3>
+            <p>
+              Replace with sprint snapshots, burndown excerpts, or shipped
+              milestone lists.
+            </p>
+          </article>
+          <article class="rail-card reveal">
+            <span class="rail-meta">Stream 04 · TBD</span>
+            <h3>Hardening &amp; handoff</h3>
+            <p>
+              Runbooks, on-call setup, training assets, and hypercare window
+              copy.
+            </p>
+          </article>
+          <article class="rail-card reveal">
+            <span class="rail-meta">Stream 05 · TBD</span>
+            <h3>Continuous evolution</h3>
+            <p>
+              Optimization backlog, A/B experiments, and model retraining hooks
+              — content later.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">02 — Service modules</p>
+            <h2>What we build</h2>
+            <p>
+              Card grid ready for richer case links, estimated timelines, and
+              stack tags per offering.
+            </p>
+          </header>
+          <ul class="cards-3">
+            <li class="card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6 10h20v4H6V10zm0 8h14v4H6v-4z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="24" cy="22" r="3" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <h3>Workflow automation</h3>
+              <p>
+                Pipelines, human-in-the-loop approvals, audit trails — details
+                TBD.
+              </p>
+            </li>
+            <li class="card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="5" y="6" width="22" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M10 14h12M10 18h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>Custom software</h3>
+              <p>
+                Product surfaces, internal tools, partner APIs — expand with
+                screenshots later.
+              </p>
+            </li>
+            <li class="card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 6v6l4 2-4 10-4-10 4-2V6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <path d="M10 22h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>AI-assisted systems</h3>
+              <p>
+                Retrieval, classification, routing — swap for responsible-AI
+                copy and limits.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="tabs-dept">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">03 — Department lenses</p>
+            <h2>Tabbed exploration shell</h2>
+            <p>
+              Each tab can host a different ICP narrative: engineering, finance,
+              operations, or executive view.
+            </p>
+          </header>
+          <div class="reveal" data-tabs>
+            <div class="tablist" role="tablist" aria-label="Department views">
+              <button type="button" class="tab" role="tab" id="tab-a" aria-selected="true" aria-controls="panel-a">Engineering</button>
+              <button type="button" class="tab" role="tab" id="tab-b" aria-selected="false" aria-controls="panel-b">Operations</button>
+              <button type="button" class="tab" role="tab" id="tab-c" aria-selected="false" aria-controls="panel-c">Executive</button>
+              <button type="button" class="tab" role="tab" id="tab-d" aria-selected="false" aria-controls="panel-d">Security</button>
+            </div>
+            <div class="tab-panels">
+              <div
+                class="tabs-panel is-active"
+                id="panel-a"
+                role="tabpanel"
+                aria-labelledby="tab-a"
+              >
+                <p class="tab-panel-lead">
+                  Placeholder: developer experience, CI hooks, observability
+                  storyboards, and repository layout — populate later.
+                </p>
+                <div class="tab-placeholder-grid" aria-hidden="true">
+                  <div class="tab-tile">DX artifact</div>
+                  <div class="tab-tile">CI diagram</div>
+                  <div class="tab-tile">SLO chart</div>
+                  <div class="tab-tile">API explorer</div>
+                </div>
+              </div>
+              <div
+                class="tabs-panel"
+                id="panel-b"
+                role="tabpanel"
+                aria-labelledby="tab-b"
+                hidden
+              >
+                <p class="tab-panel-lead">
+                  Placeholder: SLA dashboards, runbook excerpts, and training
+                  rollout calendars.
+                </p>
+                <div class="tab-placeholder-grid" aria-hidden="true">
+                  <div class="tab-tile">Queue depth</div>
+                  <div class="tab-tile">Playbook</div>
+                  <div class="tab-tile">Training</div>
+                </div>
+              </div>
+              <div
+                class="tabs-panel"
+                id="panel-c"
+                role="tabpanel"
+                aria-labelledby="tab-c"
+                hidden
+              >
+                <p class="tab-panel-lead">
+                  Placeholder: ROI model, risk register summary, and board-ready
+                  one-pagers.
+                </p>
+                <div class="tab-placeholder-grid" aria-hidden="true">
+                  <div class="tab-tile">ROI model</div>
+                  <div class="tab-tile">Risk</div>
+                  <div class="tab-tile">Board deck</div>
+                </div>
+              </div>
+              <div
+                class="tabs-panel"
+                id="panel-d"
+                role="tabpanel"
+                aria-labelledby="tab-d"
+                hidden
+              >
+                <p class="tab-panel-lead">
+                  Placeholder: data residency map, encryption standards, and
+                  vendor review pipeline.
+                </p>
+                <div class="tab-placeholder-grid" aria-hidden="true">
+                  <div class="tab-tile">SOC2 slot</div>
+                  <div class="tab-tile">DPA</div>
+                  <div class="tab-tile">Pen test</div>
+                  <div class="tab-tile">IAM</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="approach">
+        <div class="wrap split">
+          <div class="split-copy reveal">
+            <p class="kicker">04 — Operating model</p>
+            <h2>How we work</h2>
+            <p>
+              Speed without discipline creates debt. This column is ready for
+              your methodology essay, diagrams, or <em>link-out</em> to a
+              deeper playbook.
+            </p>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-phase">Phase 01</span>
+                <h3>Discover</h3>
+                <p>
+                  Placeholder for interviews, system inventory, and constraint
+                  mapping deliverables.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-phase">Phase 02</span>
+                <h3>Design</h3>
+                <p>
+                  Information architecture, integration contracts, and UX flows —
+                  swap for Figma embeds.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-phase">Phase 03</span>
+                <h3>Deliver</h3>
+                <p>
+                  Milestone table, release train calendar, and acceptance
+                  criteria templates.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-phase">Phase 04</span>
+                <h3>Evolve</h3>
+                <p>
+                  Optimization loops, regression suites, and expansion
+                  roadmap — TBD.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="split-visual orbit-wrap reveal" aria-hidden="true">
+            <div class="orbit">
+              <div class="orbit-ring"></div>
+              <div class="orbit-core">LS</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="timeline">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">05 — Engagement timeline</p>
+            <h2>Milestone rail (duplicate pattern)</h2>
+            <p>
+              Secondary timeline for retainer phases, migration waves, or
+              enterprise procurement gates.
+            </p>
+          </header>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <span class="timeline-phase">Gate A</span>
+              <h3>Intake &amp; alignment</h3>
+              <p>Placeholder — NDAs, access provisioning, stakeholder map.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-phase">Gate B</span>
+              <h3>Pilot slice</h3>
+              <p>Placeholder — vertical slice definition, success metrics.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-phase">Gate C</span>
+              <h3>Production cutover</h3>
+              <p>Placeholder — rollback strategy, comms plan, training.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">06 — Technology</p>
+            <h2>Stack &amp; patterns</h2>
+            <p>
+              Tag pills below can be generated from a CMS or JSON manifest when
+              you wire content.
+            </p>
+          </header>
+          <ul class="stack-pills reveal">
+            <li class="stack-pill">Cloud-native</li>
+            <li class="stack-pill">Event-driven</li>
+            <li class="stack-pill">API-first</li>
+            <li class="stack-pill">IaC</li>
+            <li class="stack-pill">Observability</li>
+            <li class="stack-pill">Data contracts</li>
+            <li class="stack-pill">Zero-trust</li>
+            <li class="stack-pill">LLM guardrails</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="pricing">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">07 — Engagement tiers</p>
+            <h2>Pricing scaffold</h2>
+            <p>
+              Replace amounts and bullets with real packages. The middle card is
+              visually emphasized for a default recommendation.
+            </p>
+          </header>
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <span class="price-tier">Tier · TBD</span>
+              <h3>Diagnostic</h3>
+              <div class="price-amount">$— <span>/ fixed</span></div>
+              <ul class="price-list">
+                <li>Placeholder discovery scope</li>
+                <li>Placeholder deliverable list</li>
+                <li>Placeholder timeline</li>
+              </ul>
+              <a href="#contact" class="btn btn-ghost btn-block">Inquire</a>
+            </article>
+            <article class="price-card featured reveal">
+              <span class="price-tier">Tier · TBD</span>
+              <h3>Build &amp; ship</h3>
+              <div class="price-amount">$— <span>/ tranche</span></div>
+              <ul class="price-list">
+                <li>Placeholder sprint commitment</li>
+                <li>Placeholder team composition</li>
+                <li>Placeholder success criteria</li>
+                <li>Placeholder support window</li>
+              </ul>
+              <a href="#contact" class="btn btn-primary btn-block">Book scoping</a>
+            </article>
+            <article class="price-card reveal">
+              <span class="price-tier">Tier · TBD</span>
+              <h3>Embed &amp; scale</h3>
+              <div class="price-amount">$— <span>/ month</span></div>
+              <ul class="price-list">
+                <li>Placeholder retainer hours</li>
+                <li>Placeholder SLA tier</li>
+                <li>Placeholder roadmap cadence</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline btn-block">Talk retainers</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">08 — FAQ</p>
+            <h2>Questions scaffold</h2>
+            <p>
+              Accordion pattern with animated height; swap questions anytime
+              without touching JS.
+            </p>
+          </header>
+          <div class="accordion reveal" id="faqAccordion">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What industries do you serve? (placeholder)</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel-inner">
+                  <p>
+                    Replace with your vertical strategy: regulated markets,
+                    high-velocity startups, or internal enterprise IT — plus
+                    links to vertical pages when they exist.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>How do you handle data residency? (placeholder)</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel-inner">
+                  <p>
+                    Slot for encryption standards, region pinning, key
+                    management, and subprocessors list — legal review required
+                    before publishing.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What does a typical sprint look like? (placeholder)</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel-inner">
+                  <p>
+                    Replace with ceremony schedule, artifact checklist, and
+                    stakeholder touchpoints — optional diagram embed.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Can we start with a pilot? (placeholder)</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel-inner">
+                  <p>
+                    Describe pilot sizing, evaluation window, and conversion
+                    path to broader rollout — numbers TBD.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="insights">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <p class="kicker">09 — Insights</p>
+            <h2>Publication grid</h2>
+            <p>
+              Three-card feed; extend to pagination or tag filters when your CMS
+              is connected.
+            </p>
+          </header>
+          <div class="insights-grid">
+            <article class="insight-card reveal">
+              <div class="insight-thumb">Cover · TBD</div>
+              <div class="insight-body">
+                <span class="insight-meta">Category · Date TBD</span>
+                <h3>Post title placeholder alpha</h3>
+                <p>
+                  Excerpt slot for thesis, reading time, and optional author
+                  byline when content exists.
+                </p>
+                <span class="insight-link">Read →</span>
+              </div>
+            </article>
+            <article class="insight-card reveal">
+              <div class="insight-thumb">Cover · TBD</div>
+              <div class="insight-body">
+                <span class="insight-meta">Category · Date TBD</span>
+                <h3>Post title placeholder beta</h3>
+                <p>
+                  Use for changelog entries, engineering deep dives, or
+                  automation pattern libraries.
+                </p>
+                <span class="insight-link">Read →</span>
+              </div>
+            </article>
+            <article class="insight-card reveal">
+              <div class="insight-thumb">Cover · TBD</div>
+              <div class="insight-body">
+                <span class="insight-meta">Category · Date TBD</span>
+                <h3>Post title placeholder gamma</h3>
+                <p>
+                  Reserve for customer stories once you have approvals and
+                  anonymization rules.
+                </p>
+                <span class="insight-link">Read →</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-block" id="contact">
+        <div class="wrap cta-inner reveal">
+          <h2>Ready to sprint?</h2>
+          <p>
+            Primary conversion zone — pair with a form provider, scheduling
+            widget, or CRM handoff when you wire infrastructure.
+          </p>
+          <a href="mailto:hello@leosprint.tech" class="btn btn-primary btn-lg"
+            >hello@leosprint.tech</a
+          >
+          <p class="cta-note">
+            Replace with production email, calendar link, and legal footer
+            links as you go live.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <a class="logo" href="#top">
+            <span class="logo-mark sm" aria-hidden="true"></span>
+            <span class="logo-text">LeoSprint <strong>Tech</strong></span>
+          </a>
+          <p>
+            Engineered for Speed. Built to Automate. This footer supports
+            multi-column navigation, newsletter capture, and compliance links —
+            populate when brand and legal copy are finalized.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#bento">Matrix</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#insights">Insights</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#top">Back to top</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="footer-newsletter-hint">
+            Placeholder — connect to ESP or remove block.
+          </p>
+          <form class="newsletter" id="newsletterForm" action="#" method="post">
+            <label for="newsletter-email" class="visually-hidden">Email</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="you@company.com"
+              autocomplete="email"
+            />
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> LeoSprint Tech · All rights reserved</span>
+        <p class="footer-motto">Engineered for Speed. Built to Automate.</p>
+      </div>
+    </footer>
+
+    <script src="js/canvas-hero.js" defer></script>
+    <script src="js/scroll-fx.js" defer></script>
+    <script src="js/interactions.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+/* LeoSprint Tech — design tokens (extend per brand) */
+:root {
+  --green: #2a7a5c;
+  --green-deep: #1f5d46;
+  --green-soft: #3d9172;
+  --green-bright: #4aa382;
+  --green-muted: rgba(42, 122, 92, 0.14);
+  --green-glow: rgba(42, 122, 92, 0.42);
+  --green-faint: rgba(42, 122, 92, 0.08);
+
+  --bg-deep: #050807;
+  --bg-elevated: #0b100e;
+  --bg-surface: #0e1512;
+  --bg-card: #101816;
+  --bg-card-hover: #15201a;
+  --bg-glass: rgba(14, 21, 18, 0.72);
+
+  --text: #e8f0ec;
+  --text-dim: #b8ccc0;
+  --text-muted: #7a9388;
+  --text-faint: #4d635a;
+
+  --border: rgba(42, 122, 92, 0.22);
+  --border-strong: rgba(42, 122, 92, 0.4);
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --header-h: 4.25rem;
+  --wrap: min(1240px, 92vw);
+  --bento-gap: 1rem;
+
+  --z-noise: 1000;
+  --z-progress: 999;
+  --z-preloader: 998;
+  --z-header: 120;
+  --z-backdrop: 90;
+  --z-mega: 115;
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --header-h: 4.75rem;
+  }
+}
